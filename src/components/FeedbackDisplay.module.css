@@ -1,0 +1,111 @@
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  animation: row-in 230ms ease-out both;
+}
+
+.value {
+  width: 82px;
+  height: 34px;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--heading);
+  font-size: 0.95rem;
+  line-height: 1;
+  transition: background-color 180ms ease;
+}
+
+.direction {
+  width: 24px;
+  height: 34px;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.directionCorrect {
+  color: var(--success);
+}
+
+.temperature {
+  min-width: 132px;
+  height: 34px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.perfect {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.boiling {
+  background: rgba(223, 98, 71, 0.16);
+  color: var(--accent-text);
+}
+
+.hot {
+  background: rgba(224, 124, 48, 0.15);
+  color: #a94c1b;
+}
+
+.gettingHot {
+  background: rgba(211, 151, 43, 0.15);
+  color: #8a5a12;
+}
+
+.warm {
+  background: rgba(196, 168, 38, 0.14);
+  color: #79610d;
+}
+
+.cold {
+  background: var(--blue-soft);
+  color: var(--blue-text);
+}
+
+.freezing {
+  background: var(--blue-soft-strong);
+  color: var(--blue-text);
+}
+
+:global([data-theme='dark']) .hot {
+  color: #f0a56b;
+}
+
+:global([data-theme='dark']) .gettingHot {
+  color: #e2b55e;
+}
+
+:global([data-theme='dark']) .warm {
+  color: #d8c466;
+}
+
+@media (max-width: 359px) {
+  .row {
+    gap: 4px;
+  }
+
+  .value {
+    width: 72px;
+  }
+
+  .temperature {
+    min-width: 122px;
+    padding: 0 8px;
+  }
+}

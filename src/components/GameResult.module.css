@@ -1,0 +1,80 @@
+.panel {
+  margin-top: 16px;
+  padding: 16px 16px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+  animation: result-in 260ms ease-out both;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.2;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.eyebrowWon {
+  color: var(--success);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.answer {
+  margin-top: 7px;
+  color: var(--heading);
+  font-size: 2.15rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.message {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.action {
+  min-height: 40px;
+  padding: 9px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: 0.9rem;
+  line-height: 1;
+  transition: background-color 150ms ease, transform 80ms ease;
+}
+
+.action:hover {
+  background: var(--accent-soft-strong);
+}
+
+.action:active {
+  transform: scale(0.98);
+}

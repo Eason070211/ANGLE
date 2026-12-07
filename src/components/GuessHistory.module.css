@@ -1,0 +1,20 @@
+.wrap {
+  width: 100%;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.compact {
+  margin-top: 10px;
+}
+
+@media (max-width: 359px) {
+  .list {
+    gap: 5px;
+  }
+}

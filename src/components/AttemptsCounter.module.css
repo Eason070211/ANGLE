@@ -1,0 +1,12 @@
+.attempts {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.attempts strong {
+  color: var(--heading);
+  font-weight: 700;
+}

@@ -1,0 +1,75 @@
+.body {
+  padding-top: 4px;
+}
+
+.hero {
+  text-align: center;
+}
+
+.kicker {
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.2;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.kickerWon {
+  color: var(--success);
+}
+
+.answer {
+  margin-top: 8px;
+  color: var(--heading);
+  font-size: 3rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.message {
+  max-width: 36ch;
+  margin: 9px auto 0;
+  color: var(--text);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.meta {
+  margin-top: 8px;
+  color: var(--muted-2);
+  font-size: 0.74rem;
+}
+
+.divider {
+  height: 1px;
+  margin: 20px 0 16px;
+  background: var(--border);
+}
+
+.footerRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.textButton {
+  padding: 4px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+  transition: color 150ms ease;
+}
+
+.textButton:hover {
+  color: var(--accent-text);
+}
+
+@media (max-width: 479px) {
+  .answer {
+    font-size: 2.65rem;
+  }
+}

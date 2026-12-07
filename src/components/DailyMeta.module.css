@@ -1,0 +1,23 @@
+.meta {
+  min-height: 18px;
+  color: var(--muted-2);
+  font-size: 0.73rem;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.separator {
+  padding: 0 5px;
+  color: var(--faint);
+}
+
+@media (max-width: 359px) {
+  .meta {
+    font-size: 0.68rem;
+  }
+
+  .separator {
+    padding: 0 3px;
+  }
+}

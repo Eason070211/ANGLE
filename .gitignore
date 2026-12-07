@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.npm-cache/
+.edge-profile/
+.chrome-profile/
+shots/
+*.log
